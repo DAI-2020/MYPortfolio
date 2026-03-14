@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dai Ahmed | Backend API Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f0f14;
+color:#fff;
+line-height:1.6;
+}
+
+.container{
+width:85%;
+margin:auto;
+}
+
+section{
+padding:80px 0;
+}
+
+h1,h2,h3{
+margin-bottom:20px;
+}
+
+p{
+color:#cfcfcf;
+}
+
+.btn{
+display:inline-block;
+padding:12px 25px;
+background:#7f5af0;
+color:#fff;
+text-decoration:none;
+border-radius:6px;
+margin-top:20px;
+transition:.3s;
+}
+
+.btn:hover{
+background:#5e3ec9;
+transform:translateY(-2px);
+}
+
+/* HERO */
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+min-height:100vh;
+}
+
+.hero-text{
+max-width:600px;
+}
+
+.hero img{
+width:280px;
+border-radius:50%;
+border:4px solid #7f5af0;
+}
+
+/* ABOUT */
+
+.about-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+margin-top:30px;
+}
+
+.about-card{
+background:#1a1a22;
+padding:25px;
+border-radius:8px;
+}
+
+/* SERVICES */
+
+.services-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.service-card{
+background:#1a1a22;
+padding:25px;
+border-radius:10px;
+}
+
+.price{
+color:#7f5af0;
+font-weight:600;
+margin-top:10px;
+}
+
+.time{
+font-size:14px;
+color:#aaa;
+}
+
+/* PROJECTS */
+
+.projects-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.project-card{
+background:#1a1a22;
+padding:25px;
+border-radius:10px;
+}
+
+.before{
+color:#ff7b7b;
+}
+
+.after{
+color:#7fffb2;
+}
+
+/* CONTACT */
+
+.contact a{
+color:#7f5af0;
+text-decoration:none;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:#0a0a0f;
+color:#aaa;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+.hero{
+flex-direction:column;
+text-align:center;
+}
+.hero img{
+margin-top:30px;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+
+<section class="hero container">
+
+<div class="hero-text">
+<h1>Dai Ahmed Samir Eltabakh</h1>
+<h3>Backend API Developer | .NET Engineer</h3>
+
+<p>
+I design and build secure and scalable backend APIs for startups and businesses
+using ASP.NET Core and SQL Server.
+</p>
+
+<a href="#contact" class="btn">Discuss Your Project</a>
+
+</div>
+
+<img src="./images/profile.jpg" alt="Profile Picture">
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="container">
+
+<h2>About Me</h2>
+
+<div class="about-grid">
+
+<div class="about-card">
+
+<h3>My Value</h3>
+
+<p>
+I build secure and scalable backend APIs that allow applications to run
+reliably without performance issues. My focus is clean architecture and
+maintainable backend systems.
+</p>
+
+</div>
+
+<div class="about-card">
+
+<h3>My Story</h3>
+
+<p>
+I enjoy building the systems that power real applications behind the scenes.
+Working with ASP.NET Core and SQL Server allows me to create structured APIs
+that are secure and scalable.
+</p>
+
+</div>
+
+<div class="about-card">
+
+<h3>Customer Focus</h3>
+
+<p>
+My goal is not only writing code but building backend systems that solve real
+business problems. I focus on clear communication and reliable delivery.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section class="container">
+
+<h2>Offered Services</h2>
+
+<div class="services-grid">
+
+<div class="service-card">
+
+<h3>Custom REST API Development</h3>
+
+<p>
+Idea → API Design → Development → Testing → Documentation
+</p>
+
+<p>
+Custom RESTful APIs built using ASP.NET Core designed to be secure,
+scalable, and easy to integrate with frontend applications.
+</p>
+
+<p><b>Client Gets:</b></p>
+
+<p>
+API endpoints<br>
+Database structure<br>
+Authentication system<br>
+API documentation
+</p>
+
+<p class="time">Estimated Time: 3 – 7 days</p>
+
+<p class="price">Starting at $80</p>
+
+</div>
+
+<div class="service-card">
+
+<h3>Authentication Systems</h3>
+
+<p>
+User Login → Token Generation → Secure Access
+</p>
+
+<p>
+Implementation of secure authentication systems using JWT and role-based
+authorization.
+</p>
+
+<p><b>Client Gets:</b></p>
+
+<p>
+Login & Register system<br>
+JWT tokens<br>
+Secure password hashing<br>
+Role management
+</p>
+
+<p class="time">Estimated Time: 2 – 4 days</p>
+
+<p class="price">Starting at $50</p>
+
+</div>
+
+<div class="service-card">
+
+<h3>Admin Dashboard Backend</h3>
+
+<p>
+Database → API → Admin Dashboard
+</p>
+
+<p>
+Backend APIs to support admin dashboards for managing users,
+products, or application data.
+</p>
+
+<p><b>Client Gets:</b></p>
+
+<p>
+CRUD APIs<br>
+Secure endpoints<br>
+Optimized database<br>
+Documentation
+</p>
+
+<p class="time">Estimated Time: 4 – 8 days</p>
+
+<p class="price">Starting at $100</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PREVIOUS WORK -->
+
+<section class="container">
+
+<h2>Previous Work</h2>
+
+<div class="projects-grid">
+
+<div class="project-card">
+
+<h3>TaskFlow API</h3>
+
+<p class="before">
+Before:
+Manual task tracking with no structured backend.
+</p>
+
+<p class="after">
+After:
+Secure REST API with authentication, roles, pagination,
+and optimized database queries.
+</p>
+
+</div>
+
+<div class="project-card">
+
+<h3>ShopSphere API</h3>
+
+<p class="before">
+Before:
+Unstructured product data with no backend system.
+</p>
+
+<p class="after">
+After:
+Complete e-commerce backend with product management,
+cart system, and scalable API design.
+</p>
+
+</div>
+
+<div class="project-card">
+
+<h3>AuthCore System</h3>
+
+<p class="before">
+Before:
+No authentication or access control.
+</p>
+
+<p class="after">
+After:
+Secure JWT authentication with role-based authorization
+and clean architecture.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="container contact">
+
+<h2>Contact</h2>
+
+<p>Email: <a href="mailto:daiahmed@gmail.com">daiahmed@gmail.com</a></p>
+
+<p>GitHub: <a href="https://github.com/DAI-2020" target="_blank">github.com/DAI-2020</a></p>
+
+<p>LinkedIn: <a href="https://www.linkedin.com/in/dai-eltabakh-bbaa88319" target="_blank">linkedin.com/in/dai-eltabakh</a></p>
+
+</section>
+
+<footer>
+
+© 2026 Dai Ahmed Samir Eltabakh | Backend API Developer
+
+</footer>
+
+</body>
+</html>
